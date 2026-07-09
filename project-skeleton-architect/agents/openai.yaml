@@ -1,0 +1,3 @@
+interface:
+  display_name: "Project Skeleton Architect"
+  short_description: "Design architecture-aware project skeletons"
